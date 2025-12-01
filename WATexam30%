@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Bikers Workshop</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: lightgray;
+            padding: 20px;
+        }
+    
+        #top-nav {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #top-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        #top-nav li {
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        #top-nav li.selected {
+            border-bottom: 5px solid green;
+        }
+
+        .social-icons {
+            display: flex;
+        }
+
+        .social-icons img {
+            margin-left: 10px;
+        }
+
+        #header-content {
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        main {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        #left-section {
+            background-color: lightblue;
+            width: 48%;
+            padding: 20px;
+            max-height: 550px;
+            overflow-y: scroll;
+        }
+
+        #left-section ol {
+            list-style-type: lower-roman;
+        }
+
+        #right-section {
+            background-color: lightpink;
+            width: 48%;
+            padding: 20px;
+            max-height: 550px;
+            overflow-y: scroll;
+        }
+
+        #right-section ul {
+            list-style-type: disc;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="top-nav">
+            <ul>
+                <li class="selected">Homepage</li>
+                <li>Workshop</li>
+                <li>FAQ</li>
+                <li>Contact</li>
+            </ul>
+            <div class="social-icons">
+                <h4>Follow us on:</h4>
+                <img src="fb-icon.png" alt="Facebook" width="40" height="40">
+                <img src="linked-icon.png" alt="Linked-in" width="40" height="40">
+                <img src="insta-icon.png" alt="Instagram" width="40" height="40">
+            </div>
+        </nav>
+        <div id="header-content">
+            <h1>Welcome to Beginner Bikers Workshop</h1>
+            <p>Here you will find basic instruction on how to properly take care of your bike</p>
+        </div>
+    </header>
+        <h2>
+            Instruction on Oil Change
+        </h2>
+    <main>
+        <section id="left-section">
+            <div class="image-placeholder">
+                <img src="oil-change.jpg" alt="oil change">
+            </div>
+
+            <h3>Tools & Materials Needed:</h3>
+            <ol>
+                <li>New motor oil (check viscosity)</li>
+                <li>New oil filter (if replacing)</li>
+                <li>Wrenches (socket to fit the drain plug)</li>
+                <li>Oil drain pan and Funnel</li>
+                <li>Shop rags or paper towels</li>
+                <li>Gloves (disposable or mechanic's)</li>
+                <li>New crush washer/gasket for the drain plug</li>
+            </ol>
+        </section>
+
+        <section id="right-section">
+               <h3>Stepwise Instructions:</h3>
+             <ul>
+                <li>STEP 1: Warm up the Engine</li>
+                <li>STEP 2: Park in a Flat Stable Surface and Prepare</li>
+                <li>STEP 3: Place the Oil Drain Pan below the drain plug</li>
+                <li>STEP 4: Remove the drain plug using the correct Wrench Size, Be prepared for oil to start flowing immediately</li>
+                <li>STEP 5: Let the oil drain, May take several minutes</li>
+                <li>STEP 6 (optional): Replace the Oil Filter</li>
+                <li>STEP 7: Reinstall drain plug</li>
+                <li>STEP 8: Add new oil</li>
+                <li>STEP 9: Check oil level</li>
+                <li>STEP 10: Clean up</li>
+             </ul>
+        </section>
+    </main>
+
+    <footer class="signup-footer">
+        <h3> Subscribe to receive instructions </h3>
+        <div class="form-group">
+          <input type="Your name" placeholder="Your name">
+          <input type="Your name" placeholder="Your email">
+          <button type="submit">Subscribe </button>
+        </div>
+
+    </footer>
+ 
+    <footer>
+        <p>&copy; 2025 WAT TBC - GK. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
